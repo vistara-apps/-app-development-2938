@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(214, 22%, 14%);
+  --accent: hsl(290, 90%, 60%);
+  --primary: hsl(210, 96%, 48%);
+  --surface: hsl(214, 22%, 18%);
+  --text-primary: hsl(210, 20%, 95%);
+  --text-secondary: hsl(210, 20%, 75%);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #1e1b4b 0%, #581c87 50%, #be185d 100%);
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+}
